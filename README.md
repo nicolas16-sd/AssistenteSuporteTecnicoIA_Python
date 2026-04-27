@@ -1,0 +1,1 @@
+# AssistenteSuporteTecnicoIA_Python
